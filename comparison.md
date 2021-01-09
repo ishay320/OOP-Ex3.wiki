@@ -13,6 +13,7 @@ on the following graphs:
 5. G_20000_160000_0.json
 6. G_30000_240000_0.json
 >  all of them in data directory
+#### the computer is i7-3610QM 4-core 8-thread 12gb-ram
 ### first test - shortest path
 the test made by averaging passes of random runs (10 times)
 ![](https://github.com/ishay320/OOP-Ex3/blob/main/wiki/shortest_path.png)
