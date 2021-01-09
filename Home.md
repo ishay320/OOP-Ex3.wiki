@@ -1,4 +1,4 @@
-#Welcome to the Directed Weighted Graph wiki!
+# Welcome to the Directed Weighted Graph wiki!
 ## introduction
 this is a university project about directed weighted graph in python.
 
