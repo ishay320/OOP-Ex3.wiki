@@ -1,6 +1,7 @@
 # Welcome to the Directed Weighted Graph wiki!
 ## introduction
-this is a university project about directed weighted graph in python.
+this is a university project about directed weighted graph in python.  
+This is a course of our university that the mainly idea is to designed a "project-paced-learning" (aka BPL)and to gain a good practice of OOP, OOD Programming, also about working on large scale software project Using GitHub.
 
 ## How to use
 download and put in your favorite IDE :)  
